@@ -30,17 +30,23 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=Shanidhya01&color=0e75b6&style=flat" />
 </p>
 
+</div>
+
 <br>
 
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
+</div>
+
 ## 📚 Table of Contents
 
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
+
+</div>
 
 ## 🧑‍💻 About Me
 
@@ -90,6 +96,9 @@
 <div align="center">
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
+
+</div>
+</div>
 
 ## 🧰 Tech Stack
 
@@ -178,63 +187,24 @@
 ## 📈 GitHub Stats & Activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shanidhya01&theme=aura&cache_seconds=86400" />
+  <a href="https://github.com/Shanidhya01"><img src="https://img.shields.io/github/followers/Shanidhya01?label=Followers&style=for-the-badge" alt="GitHub followers" /></a>
+  <a href="https://github.com/Shanidhya01?tab=repositories"><img src="https://img.shields.io/github/stars/Shanidhya01?affiliations=OWNER%2CCOLLABORATOR%2CORGANIZATION_MEMBER&label=Stars&style=for-the-badge" alt="GitHub stars" /></a>
+  <a href="https://github.com/Shanidhya01"><img src="https://img.shields.io/github/commit-activity/y/Shanidhya01/Shanidhya01?label=Profile%20repo%20commits%20this%20year&style=for-the-badge" alt="Profile repository commits this year" /></a>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shanidhya01&theme=aura" alt="Repos per Language" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Shanidhya01&theme=aura" alt="Most Commit Language" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shanidhya01&theme=aura" alt="GitHub Stats" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Shanidhya01&theme=aura&utcOffset=8" alt="Productive Time" width="49%" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/Shanidhya01/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shanidhya01&bg_color=000000&color=53f547&line=65f207&point=2c42ed&area=true&hide_border=true" alt="Activity Graph" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Shanidhya01&layout=compact&theme=radical&cache_seconds=86400" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Shanidhya01&show_icons=true&theme=radical&cache_seconds=86400" alt="GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=Shanidhya01&theme=radical" alt="GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com?user=Shanidhya01&theme=radical" alt="GitHub contribution streak" />
 </p>
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
-## 📌 Pinned Repositories
+## 📌 Featured Repository Stats
 
-<table align="center">
-  <tr>
-    <td>
-      <a href="https://github.com/Shanidhya01/BuildScope">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Shanidhya01&repo=BuildScope&theme=react&cache_seconds=86400" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/Shanidhya01/AXIONYX">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Shanidhya01&repo=AXIONYX&theme=react&cache_seconds=86400" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/Shanidhya01/CodeInSight">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Shanidhya01&repo=CodeInSight&theme=react&cache_seconds=86400" />
-      </a>
-    </td>
-    <td>
-      <a href="https://github.com/Shanidhya01/Journyzer">
-        <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=Shanidhya01&repo=Journyzer&theme=react&cache_seconds=86400" />
-      </a>
-    </td>
-  </tr>
-</table>
+| Repository | Description | Live stats |
+|---|---|---|
+| [BuildScope](https://github.com/Shanidhya01/BuildScope) | AI-powered project blueprint platform | [![Stars](https://img.shields.io/github/stars/Shanidhya01/BuildScope?style=flat-square)](https://github.com/Shanidhya01/BuildScope) [![Top language](https://img.shields.io/github/languages/top/Shanidhya01/BuildScope?style=flat-square)](https://github.com/Shanidhya01/BuildScope) |
+| [AXIONYX](https://github.com/Shanidhya01/AXIONYX) | Student productivity platform | [![Stars](https://img.shields.io/github/stars/Shanidhya01/AXIONYX?style=flat-square)](https://github.com/Shanidhya01/AXIONYX) [![Top language](https://img.shields.io/github/languages/top/Shanidhya01/AXIONYX?style=flat-square)](https://github.com/Shanidhya01/AXIONYX) |
+| [CodeInSight](https://github.com/Shanidhya01/CodeInSight) | AI code review app and VS Code extension | [![Stars](https://img.shields.io/github/stars/Shanidhya01/CodeInSight?style=flat-square)](https://github.com/Shanidhya01/CodeInSight) [![Top language](https://img.shields.io/github/languages/top/Shanidhya01/CodeInSight?style=flat-square)](https://github.com/Shanidhya01/CodeInSight) |
+| [Journyzer](https://github.com/Shanidhya01/Journyzer) | AI travel itinerary planner | [![Stars](https://img.shields.io/github/stars/Shanidhya01/Journyzer?style=flat-square)](https://github.com/Shanidhya01/Journyzer) [![Top language](https://img.shields.io/github/languages/top/Shanidhya01/Journyzer?style=flat-square)](https://github.com/Shanidhya01/Journyzer) |
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
 ## 🎯 All Projects
@@ -281,11 +251,14 @@
 
 <div align="center">
 
-![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)## 🌐 Industry Exposure
+![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
+</div>
 
-<div align="center">
+## 🌐 Industry Exposure
 
-![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)## 🔥 What I'm Working On
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" alt="" />
+
+## 🔥 What I'm Working On
 
 <img align="right" alt="Coding GIF" width="350" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif">
 
@@ -303,14 +276,17 @@
 
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
+<p align="center">
+  <a href="mailto:luckykumar0011s@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/shanidhya-kumar/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/Shanidhya01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-<br>
+</div>
+
 <div align="center" style="margin-top: 32px;">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Let's%20Build%20Something%20Amazing!&fontSize=24&fontColor=fff&animation=twinkling" width="100%" />
   <br>
   <i>Open for internships, collaborations, and exciting projects!</i>
 </div>
 <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-
-</div>
