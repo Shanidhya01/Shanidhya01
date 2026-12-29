@@ -20,14 +20,6 @@
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luckykumar0011s@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/luckykumar0011s/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shanidhya01)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shanidhya-kumar/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://github.com/Shanidhya01?tab=repositories)
-
-</div>
-
 <p align="center">
   <a href="https://github.com/Shanidhya01?tab=followers">
     <img alt="GitHub followers" src="https://img.shields.io/github/followers/Shanidhya01?label=Follow&style=social">
@@ -42,44 +34,11 @@
 
 <div align="center">
 
-### 🏅 Open Source Badges
-
-#### Hacktoberfest / Holopin
-
-<img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbDd0ZDhncDUwMTMyMDlrMHd1OHFlNHg5IiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=" alt="Holopin Badge" width="80" />
-<img src="https://assets.holopin.io/hf2025levels/lvl0-human.webp" alt="Holopin Badge lvl0-human" width="80" />
-<img src="https://assets.holopin.io/hf2025levels/lvl1-human.webp" alt="Holopin Badge lvl1-human" width="80" />
-<img src="https://assets.holopin.io/hf2025levels/lvl2-human.webp" alt="Holopin Badge lvl2-human" width="80" />
-<img src="https://assets.holopin.io/hf2025levels/lvl3-human.webp" alt="Holopin Badge lvl3-human" width="80" />
-<img src="https://assets.holopin.io/hf2025levels/lvl4-human.webp" alt="Holopin Badge lvl4-human" width="80" />
-<img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbWY2NmlrajQwMDAwaWUwNG8xaGRsZGF1IiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=" alt="Holopin Badge" width="80" />
-<img src="https://assets.holopin.io/hf2025levels/lvl5-human.webp" alt="Holopin Badge lvl5-human" width="80" />
-
-#### GSSoC 2026
-
-<img src="image/gssoc-badge-role_contributor.png" alt="GSSoC 2026 Contributor Badge" width="150" />
-<img src="image/gssoc-badge-first_steps.png" alt="GSSoC 2026 First Step Badge" width="150" />
-<img src="image/gssoc-badge-getting_started.png" alt="GSSoC 2026 5 PR Merge Badge" width="150" />
-<img src="image/gssoc-badge-building_momentum.png" alt="GSSoC 2026 Building Momentum Badge" width="150" />
-<img src="image/gssoc-badge-bounty_hunter.png" alt="GSSoC 2026 Bounty Hunter Badge" width="150" />
-<img src="image/gssoc-badge-bounty_master.png" alt="GSSoC 2026 Master Bounty Badge" width="150" />
-<img src="image/gssoc-badge-power_contributor.png" alt="GSSoC 2026 Power Contributor Badge" width="150" />
-<img src="image/gssoc-badge-week_one.png" alt="GSSoC 2026 Week 1 Streak Badge" width="150" />
-<img src="image/gssoc-badge-consistent.png" alt="GSSoC 2026 Week 4 Streak Badge" width="150" />
-<img src="image/gssoc-badge-point_scorer.png" alt="GSSoC 2026 Point Scorer Badge" width="150" />
-<img src="image/gssoc-badge-rising_star.png" alt="GSSoC 2026 Rising Star Badge" width="150" />
-
-</div>
-
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
 ## 📚 Table of Contents
 
 <div align="center">
-
-**[About Me](#-about-me)** • **[Highlights](#-highlights)** • **[Tech Stack](#-tech-stack)** • **[GitHub Stats](#-github-stats--activity)** • **[Projects](#-all-projects)** • **[Achievements](#-achievements--certifications)** • **[Contact](#-contact-me)**
-
-</div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
@@ -87,7 +46,7 @@
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 
-- 🎓 **3rd year B.E.** in Computer Science & Engineering (IoT & Cyber Security)
+- 🎓 4th **year B.E.** in Computer Science & Engineering (IoT & Cyber Security)
 - 🌏 **Based in** Bangalore, India
 - 👨‍💻 **Competitive coder** who enjoys crafting clean, readable code
 - 💻 **Building** full-stack applications, AI-powered tools & microservices
@@ -107,33 +66,28 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
+## 🌍 Open Source Contributions
+
+<p align="center"><i>Selected merged pull requests across open-source projects</i></p>
+
+| Project                                                             | Pull Request                                                       | Status                                                                                              | Category         | Summary                                                                         |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------- | ---------------- | ------------------------------------------------------------------------------- |
+| [EaseMotion CSS](https://github.com/SAPTARSHI-coder/EaseMotion-css) | [#34700](https://github.com/SAPTARSHI-coder/EaseMotion-css/pull/34700) | ![Merged](https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white) | ✨ UI Component | Added a responsive CSS skew-active modal for modern SaaS layouts. |
+| [Component Library](https://github.com/Gyanthakur/component-library) | [#143](https://github.com/Gyanthakur/component-library/pull/143) | ![Merged](https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white) | ✨ Component | Added a calendar component with event demos. |
+| [DevTrack](https://github.com/Priyanshu-byte-coder/devtrack) | [#2746](https://github.com/Priyanshu-byte-coder/devtrack/pull/2746) | ![Merged](https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white) | 🧪 Testing | Added comprehensive unit tests for streak calculation utilities. |
+| [100 Days 100 Web Projects](https://github.com/dhairyagothi/100_days_100_web_project) | [#3121](https://github.com/dhairyagothi/100_days_100_web_project/pull/3121) | ![Merged](https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white) | 🔐 Utility | Added a secure password generator web app. |
+| [Nyay Setu](https://github.com/viru0909-dev/nyay-setu-working) | [#1428](https://github.com/viru0909-dev/nyay-setu-working/pull/1428) | ![Merged](https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white) | 💬 Feature | Added a FAQ section for common legal queries. |
+| [QuickBasket](https://github.com/cu-sanjay/QuickBasket) | [#79](https://github.com/cu-sanjay/QuickBasket/pull/79) | ![Merged](https://img.shields.io/badge/Merged-8250df?style=flat-square&logo=github&logoColor=white) | 🔐 Auth | Required login before checkout and order placement. |
+
+<p align="center"><a href="https://github.com/Shanidhya01?tab=pull-requests">See all my pull requests →</a></p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
+
 ## 🚀 Highlights
 
 <div align="center">
 
-|  🔢  | Metric                      | Value                                                  |
-| :--: | :-------------------------- | :----------------------------------------------------- |
-|  📦  | **Projects Shipped**  | **27+** full-stack applications                  |
-|  🤖  | **AI-Powered Apps**   | **8+** projects using Gemini, OpenAI, OpenRouter |
-|  ⚡  | **Real-Time Apps**    | **5+** with Socket.io & WebSockets               |
-| 🏗️ | **Microservices**     | BuildScope — Docker + API Gateway architecture        |
-|  🧩  | **VS Code Extension** | CodeInSight — AI code reviewer                        |
-|  🎮  | **3D / Interactive**  | Three.js Solar System, AlgoFlowX visualizer            |
-
-</div>
-
 <div align="center">
-
-```yaml
-Core Strengths:
-  🛠️ Full-Stack: React, Next.js, TypeScript, Node.js, Express, MongoDB, PostgreSQL
-  ⚡ Real-Time: Socket.io, WebSockets, live collaboration
-  🔐 Security: JWT, bcrypt, Clerk, Firebase Auth, encryption
-  🐳 DevOps: Docker, Vercel, Netlify, Render, CI/CD ,Jenkins, Aws
-  📊 Data: Prisma ORM, Mongoose, Recharts, PDF generation
-```
-
-</div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
@@ -165,7 +119,7 @@ Core Strengths:
 ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
 ![Three.js](https://img.shields.io/badge/threejs-black?style=for-the-badge&logo=three.js&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-black?style=for-the-badge&logo=framer&logoColor=blue)
-![ShadCN UI](https://img.shields.io/badge/ShadCN%20UI-%23E5E7EB.svg?style=for-the-badge&logo=react&logoColor=black)
+![ShadCN UI](<https://img.shields.io/badge/ShadCN%20UI-%23E5E7EB.svg?style=for-the-badge&logo=react&logoColor=black>)
 ![Material UI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
 ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
 
@@ -188,7 +142,7 @@ Core Strengths:
 ### AI & APIs
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Google Gemini](<https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white>)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-%233448C5.svg?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Spotify](https://img.shields.io/badge/Spotify_API-1ED760?style=for-the-badge&logo=spotify&logoColor=white)
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)
@@ -214,7 +168,7 @@ Core Strengths:
 ![Nexus](https://img.shields.io/badge/Nexus-1B1C30?style=for-the-badge&logo=sonatype&logoColor=white)
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
-![Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white)
+![Maven](<https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white>)
 ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
 ![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
 
@@ -285,8 +239,6 @@ Core Strengths:
 
 ## 🎯 All Projects
 
-### 🤖 AI-Powered Applications
-
 <table align="center">
   <tr>
     <th>Project</th>
@@ -299,190 +251,39 @@ Core Strengths:
     <td><img src="https://skillicons.dev/icons?i=nextjs,express,mongodb,docker,firebase&perline=5" height="25" /></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Shanidhya01/CodeInSight"><b>🔧 CodeInSight</b></a></td>
-    <td>AI-powered code review app + VS Code extension with editor UI</td>
-    <td><img src="https://skillicons.dev/icons?i=react,express,mongodb,firebase,vscode&perline=5" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/Journyzer"><b>🗺️ Journyzer</b></a></td>
-    <td>AI travel planner — personalized, budget-aware, day-wise itineraries with PDF export</td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,ts,express,mongodb,firebase&perline=5" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/VOICE-ASSISTANT"><b>🎙️ AI Assistant</b></a></td>
-    <td>Voice-controlled AI assistant with cyberpunk UI & real-time speech recognition</td>
-    <td><img src="https://skillicons.dev/icons?i=react,vite&perline=5" height="25" /> + Gemini API</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/AI-ChatBot"><b>💬 AI ChatBot</b></a></td>
-    <td>Real-time AI chat interface with dark/light mode & glassmorphism UI</td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind&perline=5" height="25" /> + Gemini API</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/Tracktern"><b>📋 Tracktern</b></a></td>
-    <td>Smart job/internship tracker with AI-powered insights & reminders</td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,ts,firebase,mongodb,tailwind&perline=5" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/readme-generator"><b>📝 README Generator</b></a></td>
-    <td>Auto-generate polished README files for GitHub repositories</td>
-    <td><img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,supabase&perline=5" height="25" /></td>
-  </tr>
-</table>
-
-### ⚡ Real-Time & Multiplayer
-
-<table align="center">
-  <tr>
-    <th>Project</th>
-    <th>Description</th>
-    <th>Tech Stack</th>
-  </tr>
-  <tr>
     <td><a href="https://github.com/Shanidhya01/Guess"><b>🎮 Guessync</b></a></td>
     <td>Real-time multiplayer music guessing game with AI hints, Spotify & YouTube</td>
     <td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,firebase,nodejs,express,mongodb&perline=7" height="25" /></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Shanidhya01/BlinkChat"><b>💬 BlinkChat</b></a></td>
-    <td>Real-time chat app with DM, online status & cloud image uploads</td>
-    <td><img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,mongodb&perline=5" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/AXIONYX"><b>🎓 AXIONYX</b></a></td>
-    <td>Student productivity platform — attendance, assignments, career tracking, real-time chat</td>
-    <td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,firebase,nodejs,express,mongodb&perline=7" height="25" /></td>
-  </tr>
-</table>
-
-### 🛒 Full-Stack Web Applications
-
-<table align="center">
-  <tr>
-    <th>Project</th>
-    <th>Description</th>
-    <th>Tech Stack</th>
-  </tr>
-  <tr>
     <td><a href="https://github.com/Shanidhya01/Shoporia"><b>🛒 Shoporia</b></a></td>
-    <td>E-Commerce platform with cart, orders, Stripe payments & admin dashboard</td>
+    <td>E-commerce platform with cart, orders, Stripe payments & an admin dashboard</td>
     <td><img src="https://skillicons.dev/icons?i=react,vite,redux,nodejs,express,mongodb&perline=6" height="25" /></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Shanidhya01/Leetify"><b>🔍 Leetify</b></a></td>
-    <td>LeetCode-style coding platform with in-browser Monaco code editor</td>
+    <td><a href="https://github.com/Shanidhya01/AXIONYX"><b>🎓 AXIONYX</b></a></td>
+    <td>Student productivity platform — attendance, assignments, career tracking & real-time chat</td>
     <td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,firebase,nodejs,express,mongodb&perline=7" height="25" /></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Shanidhya01/SecureShare"><b>🔐 SecureShare</b></a></td>
-    <td>Secure file sharing — encryption, time-limited/one-time downloads, audit logs</td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,tailwind,express,mongodb,docker&perline=5" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/WriteWave"><b>✍️ WriteWave</b></a></td>
-    <td>Full-stack blog platform with rich text editing & user auth</td>
-    <td><img src="https://skillicons.dev/icons?i=react,vite,redux,firebase,nodejs,express,mongodb&perline=7" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/Resume-Builder"><b>📄 Resume Builder</b></a></td>
-    <td>Customizable resume builder with live preview, templates & PDF export</td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,redux&perline=4" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/BookVault"><b>📚 BookVault</b></a></td>
-    <td>Library management — borrowing, waitlists, overdue reminders, admin dashboard</td>
-    <td><img src="https://skillicons.dev/icons?i=react,tailwind,nodejs,express,mongodb&perline=5" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/Expense-Tracker"><b>💰 Expense Tracker</b></a></td>
-    <td>Income/expense tracker with data visualization & Excel export</td>
-    <td><img src="https://skillicons.dev/icons?i=react,vite,tailwind,nodejs,express,mongodb&perline=6" height="25" /></td>
-  </tr>
-
-### 🎨 SaaS, Tools & Visuals
-
-<table align="center">
-  <tr>
-    <th>Project</th>
-    <th>Description</th>
-    <th>Tech Stack</th>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/Cloudinary-Saas"><b>☁️ AI Cloudinary SaaS</b></a></td>
-    <td>SaaS platform for image/video upload, transformation & social sharing</td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,tailwind,prisma&perline=5" height="25" /> + Clerk, Cloudinary</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/AlgoFlowX"><b>📊 AlgoFlowX</b></a></td>
-    <td>Interactive step-by-step algorithm visualizer — sorting, searching, graphs, DP</td>
-    <td><img src="https://skillicons.dev/icons?i=react,vite,tailwind&perline=5" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/3-D-Solar-System"><b>🪐 3D Solar System</b></a></td>
-    <td>3D solar system simulation with interactive camera & speed controls</td>
-    <td><img src="https://skillicons.dev/icons?i=threejs,js,html,css&perline=4" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/MOVIE-HUB"><b>🎬 Movie Hub</b></a></td>
-    <td>Browse movies, anime & TV shows with trailers</td>
-    <td><img src="https://skillicons.dev/icons?i=react,materialui&perline=3" height="25" /></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Shanidhya01/StackFlow-Appwrite"><b>🔗 Stackflow</b></a></td>
-    <td>Next.js template with Stackflow navigation & Appwrite BaaS</td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,ts,appwrite&perline=3" height="25" /></td>
+    <td><a href="https://github.com/Shanidhya01/TogetherUs"><b>🤝 TogetherUs</b></a></td>
+    <td>Community platform for collaborative social connections and engagement</td>
+    <td><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&perline=4" height="25" /></td>
   </tr>
 </table>
 
 <div align="center">
 
-**[📂 View all repositories →](https://github.com/Shanidhya01?tab=repositories)**
-
+![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)
 </div>
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000"
 
-
-
-
-
-![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)## 🏅 Achievements & Certifications
+## 🏅 Achievements & Certifications
 
 <div align="center">
-
-|  🏆  | Achievement             | Detail                                                             |
-| :--: | :---------------------- | :----------------------------------------------------------------- |
-|  💻  | **LeetCode**      | Rank 51,622 —[View Profile](https://leetcode.com/u/luckykumar0011s/) |
-| 🛡️ | **Cisco**         | Cybersecurity Essentials                                           |
-|  📜  | **JavaScript**    | Fundamentals Certification                                         |
-|  🐍  | **Python**        | Programming Certification                                          |
-|  📬  | **Postman**       | API Testing Certification                                          |
-|  🤖  | **AI/ML**         | AI Foundation & Machine Learning                                   |
-|  🏅  | **Hacktoberfest** | Level 5 Contributor (Holopin badges)                               |
-|  🌟  | **GSSoC**         | GirlScript Summer of Code contributor                              |
-|  🚢  | **Open Source**   | 27+ repositories, active contributor                               |
-
-</div>
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
-
 
 ![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)## 🌐 Industry Exposure
 
 <div align="center">
-
-### 📱 Nokia Technology Visit
-
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
-
-**Attended tech session learning about:**
-
-- 🤖 AI & Machine Learning Applications
-- 📡 5G/6G Network Trials
-- 🌐 IoT Innovations
-- 🤝 Networked with Industry Professionals
-
-</div>
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
-
 
 ![](https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif)## 🔥 What I'm Working On
 
@@ -501,20 +302,6 @@ Core Strengths:
 ## 📬 Contact Me
 
 <div align="center">
-
-<a href="mailto:luckykumar0011s@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://www.linkedin.com/in/shanidhya-kumar/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/Shanidhya01">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://leetcode.com/u/luckykumar0011s/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
-</a>
-</div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
